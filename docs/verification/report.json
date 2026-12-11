@@ -1,0 +1,131 @@
+{
+  "viewport": {
+    "width": 820,
+    "height": 700
+  },
+  "initial": {
+    "label": "initial",
+    "views": [
+      {
+        "view": "A-0",
+        "slots": 32,
+        "published": 28,
+        "blank": 4
+      },
+      {
+        "view": "A-1",
+        "slots": 32,
+        "published": 28,
+        "blank": 4
+      },
+      {
+        "view": "A-2",
+        "slots": 32,
+        "published": 28,
+        "blank": 4
+      },
+      {
+        "view": "B-0",
+        "slots": 32,
+        "published": 28,
+        "blank": 4
+      },
+      {
+        "view": "B-1",
+        "slots": 32,
+        "published": 27,
+        "blank": 5
+      },
+      {
+        "view": "B-2",
+        "slots": 32,
+        "published": 28,
+        "blank": 4
+      }
+    ],
+    "published": 167,
+    "blank": 25
+  },
+  "corrected": {
+    "label": "corrected",
+    "views": [
+      {
+        "view": "A-0",
+        "slots": 32,
+        "published": 27,
+        "blank": 5
+      },
+      {
+        "view": "A-1",
+        "slots": 32,
+        "published": 28,
+        "blank": 4
+      },
+      {
+        "view": "A-2",
+        "slots": 32,
+        "published": 28,
+        "blank": 4
+      },
+      {
+        "view": "B-0",
+        "slots": 32,
+        "published": 27,
+        "blank": 5
+      },
+      {
+        "view": "B-1",
+        "slots": 32,
+        "published": 26,
+        "blank": 6
+      },
+      {
+        "view": "B-2",
+        "slots": 32,
+        "published": 28,
+        "blank": 4
+      }
+    ],
+    "published": 164,
+    "blank": 28
+  },
+  "captionBytesInitial": {
+    "A-0.json": 5747,
+    "A-1.json": 5796,
+    "A-2.json": 5867,
+    "B-0.json": 5747,
+    "B-1.json": 5639,
+    "B-2.json": 5867,
+    "layout.json": 30
+  },
+  "captionBytesCorrected": {
+    "A-0.json": 5593,
+    "A-1.json": 5796,
+    "A-2.json": 5867,
+    "B-0.json": 5593,
+    "B-1.json": 5476,
+    "B-2.json": 5867,
+    "layout.json": 30
+  },
+  "changedFiles": [
+    {
+      "name": "A-0.json",
+      "initialBytes": 5747,
+      "correctedBytes": 5593
+    },
+    {
+      "name": "B-0.json",
+      "initialBytes": 5747,
+      "correctedBytes": 5593
+    },
+    {
+      "name": "B-1.json",
+      "initialBytes": 5639,
+      "correctedBytes": 5476
+    }
+  ],
+  "changedTotalBytes": 16662,
+  "changeLimitBytes": 30720,
+  "withinLimit": true,
+  "failures": []
+}

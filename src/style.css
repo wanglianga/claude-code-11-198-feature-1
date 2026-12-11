@@ -1,0 +1,120 @@
+:root {
+  font: 16px system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color: #213337;
+  background: #eef3f3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 16px 20px 40px;
+}
+
+.ribbon {
+  background: #213337;
+  color: #fff;
+  padding: 20px 24px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.ribbon h1 {
+  margin: 0 0 6px;
+  font-size: 22px;
+}
+
+.ribbon p {
+  margin: 0;
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+nav {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+label {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+}
+
+select {
+  font: inherit;
+  padding: 5px 8px;
+  border: 1px solid #9bb0b3;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.status {
+  font-size: 14px;
+  color: #41606a;
+  min-height: 1.4em;
+}
+
+ol#captions {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+}
+
+li.cue {
+  padding: 10px 14px;
+  margin-bottom: 8px;
+  background: #fff;
+  border: 1px solid #d7e1e1;
+  border-radius: 6px;
+}
+
+li.cue-blank {
+  background: #f4f7f7;
+  border-style: dashed;
+}
+
+.cue-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #5a737a;
+  margin-bottom: 4px;
+}
+
+.cue-id {
+  font-weight: 600;
+}
+
+.cue-text {
+  margin: 0;
+  line-height: 1.55;
+}
+
+.cue-empty {
+  margin: 0;
+  color: #8aa0a4;
+  font-style: italic;
+}
+
+.audio {
+  margin-top: 24px;
+}
+
+.audio h2 {
+  font-size: 16px;
+}
+
+audio {
+  width: 100%;
+  max-width: 480px;
+}

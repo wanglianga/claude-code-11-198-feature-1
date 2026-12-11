@@ -1,0 +1,11 @@
+services:
+  caption-web:
+    build:
+      context: .
+      # 初版发行改为 materials/policy.json；默认即更正后的现行策略。
+      args:
+        CAPTION_POLICY: ${CAPTION_POLICY:-materials/policy-next.json}
+    image: hearing-caption-publication:latest
+    ports:
+      - "8765:80"
+    restart: unless-stopped

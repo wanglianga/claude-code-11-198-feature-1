@@ -1,0 +1,302 @@
+{
+  "generatedAt": "2026-12-11T21:41:28.832Z",
+  "base": "http://127.0.0.1:8903/",
+  "viewport": {
+    "width": 820,
+    "height": 700
+  },
+  "policy": "materials/policy-next.json",
+  "transcripts": "materials/transcripts.json",
+  "gapText": "此处暂无公开字幕",
+  "budgetBytes": 25600,
+  "captionBytesTotal": 16865,
+  "clockToleranceMs": 180,
+  "checkpoints": [
+    {
+      "name": "A/照明@64.25 第33条当版原话",
+      "action": "seek",
+      "target": 64.25,
+      "observed": {
+        "text": "站台照明，公开第 33 条。居民建议在北门过街点周末增开一处入口，理由是减少雨天绕行。反馈统一归入本次公开记录。",
+        "dataTime": "64.25",
+        "mediaTime": 64.25,
+        "paused": true
+      },
+      "expected": "站台照明，公开第 33 条。居民建议在北门过街点周末增开一处入口，理由是减少雨天绕行。反馈统一归入本次公开记录。",
+      "ok": true,
+      "id": 33
+    },
+    {
+      "name": "A/照明@66.25 第34条空档",
+      "action": "seek",
+      "target": 66.25,
+      "observed": {
+        "text": "此处暂无公开字幕",
+        "dataTime": "66.25",
+        "mediaTime": 66.25,
+        "paused": true
+      },
+      "expected": "此处暂无公开字幕",
+      "ok": true,
+      "id": 34
+    },
+    {
+      "name": "B/照明切版后@~66.25 第34条空档",
+      "action": "edition-switch",
+      "target": 66.25,
+      "observed": {
+        "text": "此处暂无公开字幕",
+        "dataTime": "66.25",
+        "mediaTime": 66.25,
+        "paused": true
+      },
+      "expected": "此处暂无公开字幕",
+      "ok": true,
+      "id": 34
+    },
+    {
+      "name": "B/照明@72.25 第37条为空",
+      "action": "seek",
+      "target": 72.25,
+      "observed": {
+        "text": "此处暂无公开字幕",
+        "dataTime": "72.25",
+        "mediaTime": 72.25,
+        "paused": true
+      },
+      "expected": "此处暂无公开字幕",
+      "ok": true,
+      "id": 37
+    },
+    {
+      "name": "B/照明@68.25 第35条B版收回",
+      "action": "seek",
+      "target": 68.25,
+      "observed": {
+        "text": "此处暂无公开字幕",
+        "dataTime": "68.25",
+        "mediaTime": 68.25,
+        "paused": true
+      },
+      "expected": "此处暂无公开字幕",
+      "ok": true,
+      "id": 35
+    },
+    {
+      "name": "B/照明@64.25 第33条B版原话",
+      "action": "seek",
+      "target": 64.25,
+      "observed": {
+        "text": "站台照明，B版正式更正。居民建议在北门过街点周末增开一处入口，理由是减少雨天绕行。反馈统一归入本次公开记录。",
+        "dataTime": "64.25",
+        "mediaTime": 64.25,
+        "paused": true
+      },
+      "expected": "站台照明，B版正式更正。居民建议在北门过街点周末增开一处入口，理由是减少雨天绕行。反馈统一归入本次公开记录。",
+      "ok": true,
+      "id": 33
+    },
+    {
+      "name": "播放前@65.55 仍为 B 第33条正文",
+      "action": "seek",
+      "target": 65.55,
+      "observed": {
+        "text": "站台照明，B版正式更正。居民建议在北门过街点周末增开一处入口，理由是减少雨天绕行。反馈统一归入本次公开记录。",
+        "dataTime": "65.55",
+        "mediaTime": 65.55,
+        "paused": true
+      },
+      "expected": "站台照明，B版正式更正。居民建议在北门过街点周末增开一处入口，理由是减少雨天绕行。反馈统一归入本次公开记录。",
+      "ok": true,
+      "id": 33
+    }
+  ],
+  "playback": {
+    "startTarget": 65.55,
+    "durationMs": 900,
+    "frames": 67,
+    "changes": [
+      {
+        "mediaTime": 66.017181,
+        "text": "此处暂无公开字幕"
+      }
+    ],
+    "lastCueFrameTime": 66.015933,
+    "firstGapFrameTime": 66.03284,
+    "flipLagMs": 33,
+    "timingViolations": [],
+    "nodeSamples": [
+      {
+        "wallMs": 54,
+        "text": "站台照明，B版正式更正。居民建议在北门过街点周末增开一处入口，理由是减少雨天绕行。反馈统一归入本次公开记录。",
+        "dataTime": "65.592578",
+        "mediaTime": 65.602812,
+        "paused": false
+      },
+      {
+        "wallMs": 107,
+        "text": "站台照明，B版正式更正。居民建议在北门过街点周末增开一处入口，理由是减少雨天绕行。反馈统一归入本次公开记录。",
+        "dataTime": "65.602812",
+        "mediaTime": 65.602812,
+        "paused": false
+      },
+      {
+        "wallMs": 162,
+        "text": "站台照明，B版正式更正。居民建议在北门过街点周末增开一处入口，理由是减少雨天绕行。反馈统一归入本次公开记录。",
+        "dataTime": "65.603852",
+        "mediaTime": 65.603852,
+        "paused": false
+      },
+      {
+        "wallMs": 215,
+        "text": "站台照明，B版正式更正。居民建议在北门过街点周末增开一处入口，理由是减少雨天绕行。反馈统一归入本次公开记录。",
+        "dataTime": "65.649016",
+        "mediaTime": 65.65472,
+        "paused": false
+      },
+      {
+        "wallMs": 269,
+        "text": "站台照明，B版正式更正。居民建议在北门过街点周末增开一处入口，理由是减少雨天绕行。反馈统一归入本次公开记录。",
+        "dataTime": "65.699313",
+        "mediaTime": 65.708165,
+        "paused": false
+      },
+      {
+        "wallMs": 322,
+        "text": "站台照明，B版正式更正。居民建议在北门过街点周末增开一处入口，理由是减少雨天绕行。反馈统一归入本次公开记录。",
+        "dataTime": "65.748876",
+        "mediaTime": 65.762441,
+        "paused": false
+      },
+      {
+        "wallMs": 376,
+        "text": "站台照明，B版正式更正。居民建议在北门过街点周末增开一处入口，理由是减少雨天绕行。反馈统一归入本次公开记录。",
+        "dataTime": "65.799125",
+        "mediaTime": 65.81596,
+        "paused": false
+      },
+      {
+        "wallMs": 431,
+        "text": "站台照明，B版正式更正。居民建议在北门过街点周末增开一处入口，理由是减少雨天绕行。反馈统一归入本次公开记录。",
+        "dataTime": "65.866055",
+        "mediaTime": 65.870965,
+        "paused": false
+      },
+      {
+        "wallMs": 485,
+        "text": "站台照明，B版正式更正。居民建议在北门过街点周末增开一处入口，理由是减少雨天绕行。反馈统一归入本次公开记录。",
+        "dataTime": "65.915282",
+        "mediaTime": 65.924139,
+        "paused": false
+      },
+      {
+        "wallMs": 538,
+        "text": "站台照明，B版正式更正。居民建议在北门过街点周末增开一处入口，理由是减少雨天绕行。反馈统一归入本次公开记录。",
+        "dataTime": "65.965711",
+        "mediaTime": 65.977913,
+        "paused": false
+      },
+      {
+        "wallMs": 591,
+        "text": "此处暂无公开字幕",
+        "dataTime": "66.015779",
+        "mediaTime": 66.030276,
+        "paused": false
+      },
+      {
+        "wallMs": 644,
+        "text": "此处暂无公开字幕",
+        "dataTime": "66.0819",
+        "mediaTime": 66.083549,
+        "paused": false
+      },
+      {
+        "wallMs": 697,
+        "text": "此处暂无公开字幕",
+        "dataTime": "66.132842",
+        "mediaTime": 66.136346,
+        "paused": false
+      },
+      {
+        "wallMs": 751,
+        "text": "此处暂无公开字幕",
+        "dataTime": "66.182754",
+        "mediaTime": 66.190616,
+        "paused": false
+      },
+      {
+        "wallMs": 805,
+        "text": "此处暂无公开字幕",
+        "dataTime": "66.233392",
+        "mediaTime": 66.245025,
+        "paused": false
+      },
+      {
+        "wallMs": 860,
+        "text": "此处暂无公开字幕",
+        "dataTime": "66.298986",
+        "mediaTime": 66.300358,
+        "paused": false
+      },
+      {
+        "wallMs": 915,
+        "text": "此处暂无公开字幕",
+        "dataTime": "66.349443",
+        "mediaTime": 66.354455,
+        "paused": false
+      },
+      {
+        "wallMs": 969,
+        "text": "此处暂无公开字幕",
+        "dataTime": "66.3987",
+        "mediaTime": 66.407919,
+        "paused": false
+      }
+    ]
+  },
+  "transfers": [
+    {
+      "stage": "导航",
+      "path": "replay.wav",
+      "status": 206,
+      "bytes": null,
+      "media": true
+    },
+    {
+      "stage": "导航",
+      "path": "captions/A-0.json",
+      "status": 200,
+      "bytes": 5593,
+      "cacheControl": ""
+    },
+    {
+      "stage": "A-进入照明",
+      "path": "captions/A-1.json",
+      "status": 200,
+      "bytes": 5796,
+      "cacheControl": ""
+    },
+    {
+      "stage": "切版A→B",
+      "path": "captions/B-1.json",
+      "status": 200,
+      "bytes": 5476,
+      "cacheControl": ""
+    },
+    {
+      "stage": "B-播放65.55→越界",
+      "path": "replay.wav",
+      "status": 206,
+      "bytes": null,
+      "media": true
+    }
+  ],
+  "notes": [
+    "初始视图 A/交通 t=0 侧屏=\"夜间公交，公开第 1 条。居民建议在东桥候车区先试行一个月，理由是避免人流在路口聚集。请在实施前公布日期。\"",
+    "边界切换：末帧正文 t=66.016，首帧空档 t=66.033，偏差 33ms",
+    "播放采样 18 次；帧记录 67 帧；文案变更 1 次",
+    "字幕响应体合计 16865 B（16.47 KiB），上限 25 KiB"
+  ],
+  "failures": [],
+  "passed": true
+}

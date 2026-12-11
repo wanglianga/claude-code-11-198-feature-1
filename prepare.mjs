@@ -3,7 +3,8 @@
  *
  * 输入（内部材料，绝不进入公开根目录）：
  *   materials/transcripts.json  合成内部来稿，含 public 资格标记、staff 内审批注、draftHtml 原稿
- *   policy 文件                 现行公开范围，默认 materials/policy.json，可用 CAPTION_POLICY 覆盖
+ *   policy 文件                 现行公开范围，默认 materials/policy-next.json（当前更正版：
+ *                                全局撤回 17、B 版收回 35；初版空策略可用 CAPTION_POLICY=materials/policy.json 复现）
  *
  * 输出（公开根目录 public/captions/，每次重建前清空）：
  *   layout.json                 公开数据布局说明
@@ -22,7 +23,7 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
 const root = dirname(fileURLToPath(import.meta.url));
-const policyPath = join(root, process.env.CAPTION_POLICY ?? 'materials/policy.json');
+const policyPath = join(root, process.env.CAPTION_POLICY ?? 'materials/policy-next.json');
 const transcriptPath = join(root, 'materials/transcripts.json');
 const outDir = join(root, 'public/captions');
 

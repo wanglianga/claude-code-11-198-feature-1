@@ -12,6 +12,8 @@
     "publish:initial": "CAPTION_POLICY=materials/policy.json npm run build",
     "publish:correction": "CAPTION_POLICY=materials/policy-next.json npm run build",
     "verify": "node scripts/verify.mjs",
+    "sidecheck": "node scripts/sidecheck.mjs",
+    "verify:side": "CAPTION_POLICY=materials/policy-next.json npm run build && node scripts/sidecheck.mjs",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {

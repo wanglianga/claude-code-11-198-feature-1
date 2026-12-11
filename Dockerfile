@@ -5,6 +5,8 @@ FROM node:22-alpine AS build
 WORKDIR /app
 
 COPY package.json package-lock.json ./
+# 镜像只构建静态产物，不在构建期下载 Playwright 浏览器（端到端验收在宿主机执行）。
+ENV PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1
 RUN npm ci
 
 COPY . .

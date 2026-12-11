@@ -36,8 +36,15 @@ export default function App() {
   return (
     <main data-ready={state.status === 'ready' ? viewKey : ''}>
       <header className="ribbon">
-        <h1>公开听证记录 · 字幕发行</h1>
-        <p>历史 A 版与当前 B 版 · 交通 / 照明 / 无障碍三个议程，每议程 32 个原编号时段</p>
+        <div className="ribbon-head-row">
+          <div>
+            <h1>公开听证记录 · 字幕发行</h1>
+            <p>历史 A 版与当前 B 版 · 交通 / 照明 / 无障碍三个议程，每议程 32 个原编号时段</p>
+          </div>
+          <a className="ribbon-link" href="./index.html">
+            现场侧屏 →
+          </a>
+        </div>
       </header>
 
       <nav aria-label="版次与议程选择">

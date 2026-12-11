@@ -150,7 +150,9 @@ async function walkPhase(label, policy, browser) {
     }
   });
 
-  await page.goto(BASE, { waitUntil: 'networkidle' });
+  // 根路径 / 现为现场侧屏（scripts/sidecheck.mjs 验收）；
+  // 本脚本验收已冻结的公开阅读目录入口 publication.html。
+  await page.goto(BASE + 'publication.html', { waitUntil: 'networkidle' });
   const summary = { label, views: [], published: 0, blank: 0 };
 
   for (const edition of ['A', 'B']) {

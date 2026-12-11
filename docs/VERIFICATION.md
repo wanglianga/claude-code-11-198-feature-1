@@ -1,5 +1,7 @@
 # 验收记录
 
+> **2026-12-11 现场侧屏修订追加**：根路径 `/` 已改为「听证现场侧屏」（本题修订对象），本文件记录的两阶段阅读目录验收入口相应改为 `/publication.html`（`scripts/verify.mjs` 已更新，最近一次运行仍退出码 0、零失败）。侧屏规定场景（64.25/66.25/72.25/68.25 定点、65.55 实播越 66 边界 ±180ms、25 KiB 预算、零泄露）的独立验收见 **[`docs/sidecheck/VERIFICATION.md`](../sidecheck/VERIFICATION.md)** 与 `docs/sidecheck/report.json`。
+
 验收时间：2026-12-11，随题容器内执行。运行时：Node 22.14.0、Playwright 1.65.1、缓存内 Chromium（chromium-1255）、Python 3.12 静态服务器。
 
 ## 1. 验收方法
